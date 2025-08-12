@@ -1,0 +1,14 @@
+<!-- Brevo (Sendinblue) HTML embed -->
+<!-- In Brevo: Contacts → Forms → Create a subscription form → Embed → Copy the <form> and <script> block. -->
+<!-- Paste it between EMAIL_FORM_START and EMAIL_FORM_END. Example structure: -->
+<form id="sib-form" method="POST" action="https://YOUR_SUBDOMAIN.sibforms.com/serve/MUIFORM_ID">
+  <div>
+    <input type="email" id="EMAIL" name="EMAIL" autocomplete="email" placeholder="you@business.com" required />
+  </div>
+  <div>
+    <button type="submit">Get the Checklist</button>
+  </div>
+  <div id="sib-errors" class="sib-form-message-panel" style="display:none"></div>
+</form>
+<script src="https://sibforms.com/forms/end-form/build/main.js"></script>
+<!-- Replace YOUR_SUBDOMAIN and MUIFORM_ID with the values from your Brevo embed. -->
